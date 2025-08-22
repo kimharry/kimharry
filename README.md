@@ -8,10 +8,12 @@ Here are some ideas to get you started:
 
 ### 🔭 I’m currently working on ...
 
-- Designer | MAGICEA (Sep 2024 ~ Present)
+- Editor | MAGICEA (Sep 2024 ~ Present)
 - Undergraduate Researcher | Lab of Prof. Yoon (Jan 2024 ~ Jun 2024)
-- KENTECH Student Ambassador 켄들러 (Aug 2023 ~ Present)
-    - 미디어사업부장 (Aug 2024 ~ Present)
+- KENTECH Student Ambassador 켄들러 (Sep 2023 ~ Present)
+    - 미디어사업부 영상1팀 (Sep 2023 ~ Aug 2024)
+    - 부단장 겸 미디어사업부장 (Sep 2024 ~ Jul 2025)
+    - 미디어사업부 미디어1팀 (Aug 2025 ~ Present)
 - Department of Energy Engineering, KENTECH(Korea Institute of Energy Technology) (Feb 2023 ~ Present)
 - Jeonbuk Science High School (Mar 2021 ~ Feb 2023)
 
