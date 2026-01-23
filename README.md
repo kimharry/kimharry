@@ -8,6 +8,7 @@ Here are some ideas to get you started:
 
 ### 🔭 I’m currently working on ...
 
+- Undergraduate Researcher | Viewlab of Prof. Seokju Lee (Sep 2025 ~ Present)
 - Editor | MAGICEA (Sep 2024 ~ Present)
 - Undergraduate Researcher | Lab of Prof. Yoon (Jan 2024 ~ Jun 2024)
 - KENTECH Student Ambassador 켄들러 (Sep 2023 ~ Present)
@@ -20,7 +21,7 @@ Here are some ideas to get you started:
 ### 🌱 I’m currently learning ...
 
 - Languages: Python, Go, C, C++, Javascript, HTML & CSS, etc
-- Interested Topics: Data Science, AI, Computer Security, AI Security, etc
+- Interested Topics: AI, Computer Vision, Aerospace, TRN, etc
 
     <!-- - 👯 I’m looking to collaborate on ... -->
     <!-- 🤔 I’m looking for help with ... -->
@@ -31,9 +32,8 @@ Here are some ideas to get you started:
 - Gmail: kimharry0610@gmail.com
 - KENTECH email: kimharry0610@kentech.ac.kr
 - Instagram: https://www.instagram.com/bolak_panther
-- 켄들러 Youtube: https://www.youtube.com/@켄들러
-- 켄들러 Instagram: https://www.instagram.com/kendler_official
-- MAGICEA: https://magicea.co.kr
-- MAGICEA Instagram: https://www.instagram.com/magicea_kr
+- Viewlab: https://view.kentech.ac.kr
+- 켄들러: https://www.youtube.com/@켄들러 | https://www.instagram.com/kendler_official
+- MAGICEA: https://magicea.co.kr | https://www.instagram.com/magicea_kr
   <!-- - 😄 Pronouns: ... -->
   <!-- ⚡ Fun fact: ... -->
