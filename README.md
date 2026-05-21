@@ -23,10 +23,6 @@ Here are some ideas to get you started:
 - Languages: Python, Go, C, C++, Javascript, HTML & CSS, etc
 - Interested Topics: AI, Computer Vision, Aerospace, TRN, etc
 
-    <!-- - 👯 I’m looking to collaborate on ... -->
-    <!-- 🤔 I’m looking for help with ... -->
-    <!-- - 💬 Ask me about ... -->
-
 ### 📫 How to reach me
 
 - Gmail: kimharry0610@gmail.com
