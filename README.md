@@ -23,7 +23,7 @@
     - Terrain synthetic data generation
     - Lunar Rover
 
-### 📄 Publications
+### 📄 Conferences & Publications
 - **Hyunsung Kim**, Sunwoo Mun, and Seokju Lee<sup>†</sup>, *Lunar Terrain Relative Navigation: Integration of Vision-Based Methods*, 한국우주과학회 2026년 봄 학술대회, Yeosu (Korea), Apr. 2026.
 - **Hyunsung Kim**, Sunwoo Mun, and Seokju Lee<sup>†</sup>, *Projective Invariant Triad Indexing for Integrated Lunar Terrain Relative Navigation*, 2nd Workshop on 3D Geometry Generation for Scientific Computing (3D4S), IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Denver (USA), Jun. 2026.
 - Jeongbin Sohn<sup>\*</sup>, **Hyunsung Kim**<sup>\*</sup>, Pyojin Kim<sup>†</sup>, and Seokju Lee<sup>†</sup>, *Craters as Constellations: Adapting Star Identification to Lunar Crater Identification*, Space Robotics Workshop (SRW), IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh (USA), Sep. 2026.
