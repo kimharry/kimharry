@@ -21,9 +21,16 @@
     - Terrain relative navigation
     - Terrain 3D reconstruction
     - Terrain synthetic data generation
+    - Lunar Rover
 
 ### 📄 Publications
-- **Hyunsung Kim**, Sunwoo Moon, Seokju Lee, "Projective Invariant Triad Indexing for Integrated Lunar Terrain Relative Navigation," CVPR Workshop on 3D Geometry Generation for Scientific Computing (CVPRw), 2026.
+- **Hyunsung Kim**, Sunwoo Mun, and Seokju Lee<sup>†</sup>, *Lunar Terrain Relative Navigation: Integration of Vision-Based Methods*, 한국우주과학회 2026년 봄 학술대회, Yeosu (Korea), Apr. 2026.
+- **Hyunsung Kim**, Sunwoo Mun, and Seokju Lee<sup>†</sup>, *Projective Invariant Triad Indexing for Integrated Lunar Terrain Relative Navigation*, 2nd Workshop on 3D Geometry Generation for Scientific Computing (3D4S), IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), Denver (USA), Jun. 2026.
+- Jeongbin Sohn<sup>\*</sup>, **Hyunsung Kim**<sup>\*</sup>, Pyojin Kim<sup>†</sup>, and Seokju Lee<sup>†</sup>, *Craters as Constellations: Adapting Star Identification to Lunar Crater Identification*, Space Robotics Workshop (SRW), IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh (USA), Sep. 2026.
+- Junseo Moon, **Hyunsung Kim**, Minseok Song, Sunwoo Mun, Hyeonseok Jin, and Seokju Lee<sup>†</sup>, *Design of a Compact Dual-Sided Rover with Hybrid Compliance for Planetary Exploration*, Space Robotics Workshop (SRW), IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Pittsburgh (USA), Sep. 2026.
+- Junseo Moon, **Hyunsung Kim**, Hyeonseok Jin, Jihong Lee, Sunwoo Mun, Minseok Song, and Seokju Lee<sup>†</sup>, *Development of a Reconfigurable Dual-Sided Planetary Rover with Hybrid Compliance*, 한국우주과학회 2026년 가을 학술대회, Jeju (Korea), Oct. 2026.
+
+<sub><sup>\*</sup> Equal contribution. <sup>†</sup> Corresponding author.</sub>
 
 ### 📫 How to reach me
 - Email: kimharry0610@{gmail.com, kentech.ac.kr, magicea.co.kr}
