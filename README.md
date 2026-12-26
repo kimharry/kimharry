@@ -16,6 +16,7 @@ My research focuses on lunar terrain relative navigation, 3D terrain reconstruct
     - Implemented the projective-invariant crater localization and visual odometry modules of an EKF-based lunar navigation system (Python, NumPy)
     - Built the lunar terrain test dataset using LROC QuickMap
     - Developed a crater identification method adapted from the TETRA star identification algorithm
+    - Participated in a KARI-funded research project on terrain-simulation image generation for lunar lander ground tests and lander camera applications (달착륙선 지상시험 지형모사 영상 생성 및 달착륙선 카메라 활용방안 연구) (Apr 2026 ~ Dec 2026)
 - Editor | [MAGICEA](https://magicea.co.kr) ([Instagram](https://www.instagram.com/magicea_kr)) (Sep 2024 ~ Present)
 - KENTECH Student Ambassador | Former Vice President & Head of Media Division, Kendler (켄들러) ([YouTube](https://www.youtube.com/@켄들러), [Instagram](https://www.instagram.com/kendler_official)) (Sep 2023 ~ Jul 2026)
 - Undergraduate Researcher | STIS Lab, Prof. Seunghyun Yoon (Jan 2024 ~ Jun 2024)
